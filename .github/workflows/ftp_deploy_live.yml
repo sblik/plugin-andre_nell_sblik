@@ -39,7 +39,7 @@ jobs:
           server: ftp.sblik.com
           username: ${{ secrets.FTP_LIVE_USERNAME }}
           password: ${{ secrets.FTP_LIVE_PASSWORD }}         
-          server-dir: /
+          server-dir: /public_html/wp-content/plugins/plugins-andre_nell_sblik
           exclude: |
             **/exclude/**
             **/.github/** 
